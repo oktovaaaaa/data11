@@ -1,0 +1,48 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="grade"/>
+        <attribute name="authors" value="USER"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2024-09-23 06:24:27 PM"/>
+        <attribute name="created" value="VVNFUjtCTEFDS1k7MjAyNC0wOS0yMzswNjoxOTowNiBQTTsyMDQ1"/>
+        <attribute name="edited" value="VVNFUjtCTEFDS1k7MjAyNC0wOS0yMzswNjoyNDoyNyBQTTsxOzIxNTI="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="x" type="Integer" array="False" size=""/>
+            <output expression="&quot;Masukkan nilai kuliah anda&quot;" newline="True"/>
+            <input variable="x"/>
+            <if expression="x&gt;=80">
+                <then>
+                    <output expression="&quot;Grade anda A&quot;" newline="True"/>
+                </then>
+                <else>
+                    <if expression="X&gt;=65">
+                        <then>
+                            <output expression="&quot;Grade anda B&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <if expression="X&gt;=50">
+                                <then>
+                                    <output expression="&quot;Grade anda C&quot;" newline="True"/>
+                                </then>
+                                <else>
+                                    <if expression="X&gt;=35">
+                                        <then>
+                                            <output expression="&quot;Grade anda D&quot;" newline="True"/>
+                                        </then>
+                                        <else>
+                                            <output expression="&quot;Grade anda E&quot;" newline="True"/>
+                                        </else>
+                                    </if>
+                                </else>
+                            </if>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

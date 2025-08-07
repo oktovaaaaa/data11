@@ -1,0 +1,8 @@
+42324001 | Oktova | Daspro | 99
+42324002 | Brahmana | Daspro | 87
+42324003 | Kenedi | Daspro | 67
+42324006 | Tonggi | Daspro | 88
+42324009 | Natasya | Daspro | 99
+42324038 | Aditia | Daspro | 98
+42324036 | Oktova | Daspro | 80
+42324031 | Steven | Daspro | 76

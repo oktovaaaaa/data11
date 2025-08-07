@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="max2"/>
+        <attribute name="authors" value="USER"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2024-09-23 08:02:36 PM"/>
+        <attribute name="created" value="VVNFUjtCTEFDS1k7MjAyNC0wOS0yMzswNzo0NToyMiBQTTsyMDQz"/>
+        <attribute name="edited" value="VVNFUjtCTEFDS1k7MjAyNC0wOS0yMzswODowMjozNiBQTTsxOzIxNTA="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="x" type="Integer" array="False" size=""/>
+            <input variable="x"/>
+            <declare name="y" type="Integer" array="False" size=""/>
+            <input variable="y"/>
+            <if expression="x&gt;y">
+                <then>
+                    <output expression="&quot;Maka %d terbesar adalah,x&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;Maka %d adalah bilangan terbesar,y&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

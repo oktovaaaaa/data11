@@ -1,0 +1,44 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="masaatunggak"/>
+        <attribute name="authors" value="USER"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2024-09-23 09:02:20 PM"/>
+        <attribute name="created" value="VVNFUjtCTEFDS1k7MjAyNC0wOS0yMzswODoxNTowMiBQTTsyMDM5"/>
+        <attribute name="edited" value="VVNFUjtCTEFDS1k7MjAyNC0wOS0yMzswOTowMjoyMCBQTTsyOzIxNDU="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="masatunggakan" type="Integer" array="False" size=""/>
+            <declare name="pokokhutang" type="Real" array="False" size=""/>
+            <output expression="&quot;Masatunggakan anda&quot;" newline="True"/>
+            <input variable="masatunggakan"/>
+            <output expression="&quot;Pokok hutang anda&quot;" newline="True"/>
+            <input variable="pokokhutang"/>
+            <if expression="pokokhutang&lt;=100">
+                <then>
+                    <if expression="masatunggakan&lt;=6">
+                        <then>
+                            <output expression="&quot;Peringkat kredit dijadwalkan&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <output expression="&quot;Peringkat kredit gagalkan&quot;" newline="True"/>
+                        </else>
+                    </if>
+                </then>
+                <else>
+                    <if expression="masatunggakan&lt;=12">
+                        <then>
+                            <output expression="&quot;Peringkat kredit dijadwalkan&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <output expression="&quot;Peringkat kredit gagalkan&quot;" newline="True"/>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

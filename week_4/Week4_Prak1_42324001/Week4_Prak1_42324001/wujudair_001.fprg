@@ -1,0 +1,41 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="suhu"/>
+        <attribute name="authors" value="USER"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2024-09-23 07:45:19 PM"/>
+        <attribute name="created" value="VVNFUjtCTEFDS1k7MjAyNC0wOS0yMzswNzozOTo0NyBQTTsyMDUz"/>
+        <attribute name="edited" value="VVNFUjtCTEFDS1k7MjAyNC0wOS0yMzswNzo0NToxOSBQTTsxOzIxNTc="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="x" type="Integer" array="False" size=""/>
+            <output expression="&quot;Masukkan suhu air&quot;" newline="True"/>
+            <input variable="x"/>
+            <if expression="x &lt; 0">
+                <then>
+                    <output expression="&quot;Padat&quot;" newline="True"/>
+                </then>
+                <else>
+                    <if expression="x &lt; 100">
+                        <then>
+                            <output expression="&quot;Cair&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <if expression="x &gt; 100">
+                                <then>
+                                    <output expression="&quot;Gas&quot;" newline="True"/>
+                                </then>
+                                <else>
+                                    <output expression="&quot;Tak diketahui&quot;" newline="True"/>
+                                </else>
+                            </if>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
